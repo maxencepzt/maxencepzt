@@ -20,7 +20,7 @@
 ### 👨‍💻 À propos de moi
 
 - 🎓 Diplômé d'un **BUT Informatique**, j'intègre l'**EFREI** l'année prochaine en majeure **Big Data & Machine Learning** pour une alternance en **Intelligence Artificielle** ou **DevOps**.
-- 💼 Développeur de [mon portfolio personnel](https://maxencepzt.fr) et du site [Rusk Records](https://ruskrecords.fr).
+- 💼 Développeur de [mon portfolio personnel](https://maxencepzt.fr) et du site [Rusk Records](https://ruskrecords.com).
 - 🎯 Ayant des bases très solides en **développement Fullstack** (React, Next.js, Symfony, etc), je concentre désormais mon apprentissage sur l'**Intelligence Artificielle**, domaine dans lequel j'ai une soif d'apprendre et de progresser !
 
 ---
