@@ -19,9 +19,9 @@
 
 ### 👨‍💻 À propos de moi
 
-- 🎓 Diplômé d'un **BUT Informatique**, j'intègre l'**EFREI** l'année prochaine en majeure **Big Data & Machine Learning** pour une alternance en **Intelligence Artificielle** ou **DevOps**.
-- 💼 Développeur de [mon portfolio personnel](https://maxencepzt.fr) et du site [Rusk Records](https://ruskrecords.com).
-- 🎯 Ayant des bases très solides en **développement Fullstack** (React, Next.js, Symfony, etc), je concentre désormais mon apprentissage sur l'**Intelligence Artificielle**, domaine dans lequel j'ai une soif d'apprendre et de progresser !
+- 🎓 Diplômé d'un **BUT Informatique**, j'intègre l'**EFREI** l'année prochaine en majeure **Logiciels et Systèmes d’information** pour une alternance en **Développement web** ou **DevOps**.
+- 💼 Développeur de [mon portfolio personnel](https://maxencepzt.fr) et du site [Rusk Records](https://ruskrecords.com) (en cours 🔨).
+- 🎯 Ayant des bases très solides en **développement Fullstack** (React, Next.js, Symfony, etc), je souhaite poursuivre sur cette voie.
 
 ---
 
@@ -31,14 +31,6 @@
   <a href="https://skillicons.dev" target="_blank">
     <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,php,symfony,python,git,github,vscode,docker,mysql,postgres&perline=7" alt="My Skills" />
   </a>
-</p>
-
----
-
-### 📈 Statistiques Wakatime
-
-<p align="center">
-  <a href="https://wakatime.com"><img src="https://wakatime.com/share/@maxencepzt/68aeeee1-bb1b-44fb-aad4-5b87cf815c23.png" /></a>
 </p>
 
 ---
